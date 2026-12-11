@@ -1,0 +1,1 @@
+worker: python dodo_hitter.py

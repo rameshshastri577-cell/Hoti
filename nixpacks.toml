@@ -1,0 +1,8 @@
+[phases.setup]
+nixPkgs = ["python311", "chromium"]
+
+[phases.install]
+cmds = ["pip install -r requirements.txt", "playwright install chromium", "playwright install-deps"]
+
+[start]
+cmd = "python dodo_hitter.py"

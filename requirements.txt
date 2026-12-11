@@ -1,0 +1,4 @@
+pyTelegramBotAPI
+playwright
+requests
+requests[socks]
